@@ -1,0 +1,13 @@
+package org.example.Servidor;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class Laboratorio8ApplicationTests {
+
+    @Test
+    void contextLoads() {
+    }
+
+}
